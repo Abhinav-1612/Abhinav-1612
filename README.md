@@ -7,7 +7,7 @@
 
 <p align="left"><img src="https://komarev.com/ghpvc/?username=abhinav-1612&label=Profile%20views&color=0e75b6&style=flat" alt="abhinav-1612" /></p>
 
-- 🔭 I’m currently working on **RAG/GEN AI project**
+- 🔭 I’m currently working on **RAG/GEN AI/AGENTIC AI project**
 - 🌱 I’m currently learning **AI/ML/GENAI/DSA, Langchain**
 - 📫 How to reach me **abhinavishu0311@gmail.com**
 - ⚡ Fun fact **I am smart**
