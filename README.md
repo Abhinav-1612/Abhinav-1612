@@ -59,5 +59,4 @@ A multi-agent career assistant that reads job descriptions from URLs or PDFs, re
 <br>
 
 <p align="left"><img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=abhinav-1612&show_icons=true&locale=en&layout=compact&v=3&theme=dracula" alt="abhinav-1612" /></p>
-<p align="left"><img src="https://github-readme-stats-fast.vercel.app/api?username=abhinav-1612&show_icons=true&locale=en&v=3&theme=dracula" alt="abhinav-1612" /></p>
 <p align="left"><img src="https://github-readme-streak-stats.herokuapp.com/?user=abhinav-1612&theme=dracula" alt="abhinav-1612" /></p>
